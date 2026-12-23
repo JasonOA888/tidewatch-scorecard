@@ -1,16 +1,16 @@
 {
  "label": "LIVE track record",
  "start": "2026-10-28",
- "day": 56,
+ "day": 57,
  "of": 30,
- "updatedAt": "2026-12-22T07:52:06+00:00",
+ "updatedAt": "2026-12-23T07:43:30+00:00",
  "latest": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "index": {
    "H100": {
     "index": 2.69,
     "quotes": {
-     "vast": 2.667,
+     "vast": 2.001,
      "runpod": 2.69,
      "lambda": 4.59,
      "aws": 6.88,
@@ -26,9 +26,9 @@
     "nSources": 5
    },
    "H200": {
-    "index": 4.081,
+    "index": 4.212,
     "quotes": {
-     "vast": 4.081,
+     "vast": 4.212,
      "runpod": 3.59,
      "aws": 7.912
     },
@@ -40,9 +40,9 @@
     "nSources": 3
    },
    "B200": {
-    "index": 7.502,
+    "index": 7.504,
     "quotes": {
-     "vast": 7.502,
+     "vast": 7.504,
      "runpod": 5.98,
      "lambda": 7.69,
      "aws": 14.242
@@ -58,7 +58,7 @@
    "A100": {
     "index": 1.19,
     "quotes": {
-     "vast": 0.767,
+     "vast": 0.791,
      "runpod": 1.19,
      "lambda": 1.99,
      "aws": 3.431,
@@ -76,7 +76,7 @@
    "L40S": {
     "index": 0.79,
     "quotes": {
-     "vast": 0.601,
+     "vast": 0.655,
      "runpod": 0.79,
      "aws": 1.861
     },
@@ -90,7 +90,7 @@
    "RTX 4090": {
     "index": 0.34,
     "quotes": {
-     "vast": 0.467,
+     "vast": 0.441,
      "runpod": 0.34
     },
     "weights": {
@@ -103,90 +103,90 @@
   "forecasts": {
    "H100": {
     "1": {
-     "target": "2026-12-23",
+     "target": "2026-12-24",
      "point": 2.69,
      "lo80": 2.637,
      "hi80": 2.744,
-     "challenger": 2.862
+     "challenger": 3.012
     },
     "7": {
-     "target": "2026-12-29",
+     "target": "2026-12-30",
      "point": 2.69,
      "lo80": 2.585,
      "hi80": 2.8,
-     "challenger": 2.862
+     "challenger": 3.012
     },
     "30": {
-     "target": "2027-01-21",
+     "target": "2027-01-22",
      "point": 2.69,
      "lo80": 2.483,
      "hi80": 2.914,
-     "challenger": 2.853
+     "challenger": 3.029
     }
    },
    "H200": {
     "1": {
-     "target": "2026-12-23",
-     "point": 4.081,
-     "lo80": 4.0,
-     "hi80": 4.163,
-     "challenger": 4.409
+     "target": "2026-12-24",
+     "point": 4.212,
+     "lo80": 4.129,
+     "hi80": 4.297,
+     "challenger": 4.471
     },
     "7": {
-     "target": "2026-12-29",
-     "point": 4.081,
-     "lo80": 3.921,
-     "hi80": 4.248,
-     "challenger": 4.409
+     "target": "2026-12-30",
+     "point": 4.212,
+     "lo80": 4.047,
+     "hi80": 4.384,
+     "challenger": 4.471
     },
     "30": {
-     "target": "2027-01-21",
-     "point": 4.081,
-     "lo80": 3.767,
-     "hi80": 4.421,
-     "challenger": 4.27
+     "target": "2027-01-22",
+     "point": 4.212,
+     "lo80": 3.888,
+     "hi80": 4.563,
+     "challenger": 4.371
     }
    },
    "B200": {
     "1": {
-     "target": "2026-12-23",
-     "point": 7.502,
-     "lo80": 7.353,
-     "hi80": 7.654,
-     "challenger": 7.579
+     "target": "2026-12-24",
+     "point": 7.504,
+     "lo80": 7.355,
+     "hi80": 7.656,
+     "challenger": 7.577
     },
     "7": {
-     "target": "2026-12-29",
-     "point": 7.502,
-     "lo80": 7.208,
-     "hi80": 7.808,
-     "challenger": 7.579
+     "target": "2026-12-30",
+     "point": 7.504,
+     "lo80": 7.21,
+     "hi80": 7.81,
+     "challenger": 7.577
     },
     "30": {
-     "target": "2027-01-21",
-     "point": 7.502,
-     "lo80": 6.925,
-     "hi80": 8.127,
-     "challenger": 7.537
+     "target": "2027-01-22",
+     "point": 7.504,
+     "lo80": 6.927,
+     "hi80": 8.129,
+     "challenger": 7.553
     }
    },
    "A100": {
     "1": {
-     "target": "2026-12-23",
+     "target": "2026-12-24",
      "point": 1.19,
      "lo80": 1.166,
      "hi80": 1.214,
      "challenger": 1.19
     },
     "7": {
-     "target": "2026-12-29",
+     "target": "2026-12-30",
      "point": 1.19,
      "lo80": 1.143,
      "hi80": 1.239,
      "challenger": 1.19
     },
     "30": {
-     "target": "2027-01-21",
+     "target": "2027-01-22",
      "point": 1.19,
      "lo80": 1.099,
      "hi80": 1.289,
@@ -195,21 +195,21 @@
    },
    "L40S": {
     "1": {
-     "target": "2026-12-23",
+     "target": "2026-12-24",
      "point": 0.79,
      "lo80": 0.774,
      "hi80": 0.806,
      "challenger": 0.788
     },
     "7": {
-     "target": "2026-12-29",
+     "target": "2026-12-30",
      "point": 0.79,
      "lo80": 0.759,
      "hi80": 0.822,
      "challenger": 0.788
     },
     "30": {
-     "target": "2027-01-21",
+     "target": "2027-01-22",
      "point": 0.79,
      "lo80": 0.729,
      "hi80": 0.856,
@@ -218,21 +218,21 @@
    },
    "RTX 4090": {
     "1": {
-     "target": "2026-12-23",
+     "target": "2026-12-24",
      "point": 0.34,
      "lo80": 0.333,
      "hi80": 0.347,
      "challenger": 0.34
     },
     "7": {
-     "target": "2026-12-29",
+     "target": "2026-12-30",
      "point": 0.34,
      "lo80": 0.327,
      "hi80": 0.354,
      "challenger": 0.34
     },
     "30": {
-     "target": "2027-01-21",
+     "target": "2027-01-22",
      "point": 0.34,
      "lo80": 0.314,
      "hi80": 0.368,
@@ -260,21 +260,16 @@
     "detail": "azure 12.29 vs median 2.69 (+357%)"
    },
    {
-    "cls": "H100",
-    "type": "index_jump",
-    "detail": "-20.9% day-over-day"
-   },
-   {
     "cls": "H200",
     "source": "aws",
     "type": "source_outlier",
-    "detail": "aws 7.912 vs median 4.081 (+94%)"
+    "detail": "aws 7.912 vs median 4.212 (+88%)"
    },
    {
     "cls": "B200",
     "source": "aws",
     "type": "source_outlier",
-    "detail": "aws 14.242 vs median 7.502 (+90%)"
+    "detail": "aws 14.242 vs median 7.504 (+90%)"
    },
    {
     "cls": "A100",
@@ -304,32 +299,32 @@
   "sources": {
    "vast": {
     "ok": true,
-    "at": "2026-12-22T07:52:02+00:00"
+    "at": "2026-12-23T07:43:26+00:00"
    },
    "runpod": {
     "ok": true,
-    "at": "2026-12-22T07:52:02+00:00"
+    "at": "2026-12-23T07:43:27+00:00"
    },
    "lambda": {
     "ok": true,
-    "at": "2026-12-22T07:52:03+00:00"
+    "at": "2026-12-23T07:43:27+00:00"
    },
    "aws": {
     "ok": true,
-    "at": "2026-12-22T07:52:03+00:00"
+    "at": "2026-12-23T07:43:27+00:00"
    },
    "azure": {
     "ok": true,
-    "at": "2026-12-22T07:52:04+00:00"
+    "at": "2026-12-23T07:43:28+00:00"
    },
    "openrouter": {
     "ok": true,
-    "at": "2026-12-22T07:52:04+00:00"
+    "at": "2026-12-23T07:43:28+00:00"
    }
   },
   "openrouter": {
    "models": 488,
-   "medianOutputUsdPerM": 2.1
+   "medianOutputUsdPerM": 2.25
   }
  },
  "ledger": [
@@ -896,315 +891,21 @@
     "chain": "bsc-testnet",
     "status": "pending: no funded testnet key configured (faucet needs a human)"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "day": 57,
+   "file": "forecasts/2026-12-23.json",
+   "sha256": "ed11bf94c63ad0e860b13600a98a71e10220d3d61b9b76cc7cd27b5f3829f646",
+   "issuedAt": "2026-12-23T07:43:28+00:00",
+   "openTimestamps": "forecasts/2026-12-23.json.ots.b64",
+   "bsc": {
+    "chain": "bsc-testnet",
+    "status": "pending: no funded testnet key configured (faucet needs a human)"
+   }
   }
  ],
  "scored": [
-  {
-   "issued": "2026-11-25",
-   "target": "2026-11-26",
-   "cls": "H100",
-   "h": 1,
-   "point": 3.346,
-   "lo80": 3.28,
-   "hi80": 3.414,
-   "actual": 2.69,
-   "ape": 0.24387,
-   "inside": false,
-   "naiveApe": 0.24387,
-   "moved": true,
-   "challenger": 3.06,
-   "challengerDirOk": true,
-   "commitSha256": "bd0e97612f8f6faedd78a259ce58f9455a11dee058bff3e81f6be638792cb14e"
-  },
-  {
-   "issued": "2026-11-25",
-   "target": "2026-11-26",
-   "cls": "H200",
-   "h": 1,
-   "point": 5.815,
-   "lo80": 5.7,
-   "hi80": 5.932,
-   "actual": 4.687,
-   "ape": 0.24067,
-   "inside": false,
-   "naiveApe": 0.24067,
-   "moved": true,
-   "challenger": 5.279,
-   "challengerDirOk": true,
-   "commitSha256": "bd0e97612f8f6faedd78a259ce58f9455a11dee058bff3e81f6be638792cb14e"
-  },
-  {
-   "issued": "2026-11-25",
-   "target": "2026-11-26",
-   "cls": "L40S",
-   "h": 1,
-   "point": 0.79,
-   "lo80": 0.774,
-   "hi80": 0.806,
-   "actual": 0.79,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 0.793,
-   "challengerDirOk": true,
-   "commitSha256": "bd0e97612f8f6faedd78a259ce58f9455a11dee058bff3e81f6be638792cb14e"
-  },
-  {
-   "issued": "2026-11-25",
-   "target": "2026-11-26",
-   "cls": "RTX 4090",
-   "h": 1,
-   "point": 0.34,
-   "lo80": 0.333,
-   "hi80": 0.347,
-   "actual": 0.34,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 0.34,
-   "challengerDirOk": true,
-   "commitSha256": "bd0e97612f8f6faedd78a259ce58f9455a11dee058bff3e81f6be638792cb14e"
-  },
-  {
-   "issued": "2026-10-28",
-   "target": "2026-11-27",
-   "cls": "A100",
-   "h": 30,
-   "point": 1.19,
-   "lo80": 1.099,
-   "hi80": 1.289,
-   "actual": 1.19,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": null,
-   "challengerDirOk": null,
-   "commitSha256": "420f1ca337933a54508e2ffdc960ab9ff3b2514d9a464247f4c0722d1a098f84"
-  },
-  {
-   "issued": "2026-10-28",
-   "target": "2026-11-27",
-   "cls": "B200",
-   "h": 30,
-   "point": 6.69,
-   "lo80": 6.176,
-   "hi80": 7.247,
-   "actual": 7.69,
-   "ape": 0.13004,
-   "inside": false,
-   "naiveApe": 0.13004,
-   "moved": true,
-   "challenger": null,
-   "challengerDirOk": null,
-   "commitSha256": "420f1ca337933a54508e2ffdc960ab9ff3b2514d9a464247f4c0722d1a098f84"
-  },
-  {
-   "issued": "2026-10-28",
-   "target": "2026-11-27",
-   "cls": "H100",
-   "h": 30,
-   "point": 2.69,
-   "lo80": 2.483,
-   "hi80": 2.914,
-   "actual": 2.69,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": null,
-   "challengerDirOk": null,
-   "commitSha256": "420f1ca337933a54508e2ffdc960ab9ff3b2514d9a464247f4c0722d1a098f84"
-  },
-  {
-   "issued": "2026-10-28",
-   "target": "2026-11-27",
-   "cls": "H200",
-   "h": 30,
-   "point": 5.054,
-   "lo80": 4.665,
-   "hi80": 5.475,
-   "actual": 5.067,
-   "ape": 0.00257,
-   "inside": true,
-   "naiveApe": 0.00257,
-   "moved": false,
-   "challenger": null,
-   "challengerDirOk": null,
-   "commitSha256": "420f1ca337933a54508e2ffdc960ab9ff3b2514d9a464247f4c0722d1a098f84"
-  },
-  {
-   "issued": "2026-10-28",
-   "target": "2026-11-27",
-   "cls": "L40S",
-   "h": 30,
-   "point": 0.79,
-   "lo80": 0.729,
-   "hi80": 0.856,
-   "actual": 0.79,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": null,
-   "challengerDirOk": null,
-   "commitSha256": "420f1ca337933a54508e2ffdc960ab9ff3b2514d9a464247f4c0722d1a098f84"
-  },
-  {
-   "issued": "2026-10-28",
-   "target": "2026-11-27",
-   "cls": "RTX 4090",
-   "h": 30,
-   "point": 0.34,
-   "lo80": 0.314,
-   "hi80": 0.368,
-   "actual": 0.34,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": null,
-   "challengerDirOk": null,
-   "commitSha256": "420f1ca337933a54508e2ffdc960ab9ff3b2514d9a464247f4c0722d1a098f84"
-  },
-  {
-   "issued": "2026-11-20",
-   "target": "2026-11-27",
-   "cls": "A100",
-   "h": 7,
-   "point": 1.19,
-   "lo80": 1.143,
-   "hi80": 1.239,
-   "actual": 1.19,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 1.19,
-   "challengerDirOk": true,
-   "commitSha256": "eb1feae17e3f1dcaf9382ac9a768408456a4dccad153d737e93e77c89e89ff99"
-  },
-  {
-   "issued": "2026-11-20",
-   "target": "2026-11-27",
-   "cls": "B200",
-   "h": 7,
-   "point": 7.69,
-   "lo80": 7.388,
-   "hi80": 8.004,
-   "actual": 7.69,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 7.597,
-   "challengerDirOk": false,
-   "commitSha256": "eb1feae17e3f1dcaf9382ac9a768408456a4dccad153d737e93e77c89e89ff99"
-  },
-  {
-   "issued": "2026-11-20",
-   "target": "2026-11-27",
-   "cls": "H100",
-   "h": 7,
-   "point": 2.69,
-   "lo80": 2.585,
-   "hi80": 2.8,
-   "actual": 2.69,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 2.69,
-   "challengerDirOk": true,
-   "commitSha256": "eb1feae17e3f1dcaf9382ac9a768408456a4dccad153d737e93e77c89e89ff99"
-  },
-  {
-   "issued": "2026-11-20",
-   "target": "2026-11-27",
-   "cls": "H200",
-   "h": 7,
-   "point": 5.264,
-   "lo80": 5.058,
-   "hi80": 5.479,
-   "actual": 5.067,
-   "ape": 0.03888,
-   "inside": true,
-   "naiveApe": 0.03888,
-   "moved": true,
-   "challenger": 4.639,
-   "challengerDirOk": true,
-   "commitSha256": "eb1feae17e3f1dcaf9382ac9a768408456a4dccad153d737e93e77c89e89ff99"
-  },
-  {
-   "issued": "2026-11-20",
-   "target": "2026-11-27",
-   "cls": "L40S",
-   "h": 7,
-   "point": 0.79,
-   "lo80": 0.759,
-   "hi80": 0.822,
-   "actual": 0.79,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 0.794,
-   "challengerDirOk": true,
-   "commitSha256": "eb1feae17e3f1dcaf9382ac9a768408456a4dccad153d737e93e77c89e89ff99"
-  },
-  {
-   "issued": "2026-11-20",
-   "target": "2026-11-27",
-   "cls": "RTX 4090",
-   "h": 7,
-   "point": 0.34,
-   "lo80": 0.327,
-   "hi80": 0.354,
-   "actual": 0.34,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 0.34,
-   "challengerDirOk": true,
-   "commitSha256": "eb1feae17e3f1dcaf9382ac9a768408456a4dccad153d737e93e77c89e89ff99"
-  },
-  {
-   "issued": "2026-11-26",
-   "target": "2026-11-27",
-   "cls": "A100",
-   "h": 1,
-   "point": 1.19,
-   "lo80": 1.166,
-   "hi80": 1.214,
-   "actual": 1.19,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 1.19,
-   "challengerDirOk": true,
-   "commitSha256": "332fb57e745c7364f6ecf11355265c26f358332b05118d023548c4911951bdf7"
-  },
-  {
-   "issued": "2026-11-26",
-   "target": "2026-11-27",
-   "cls": "B200",
-   "h": 1,
-   "point": 7.69,
-   "lo80": 7.538,
-   "hi80": 7.845,
-   "actual": 7.69,
-   "ape": 0.0,
-   "inside": true,
-   "naiveApe": 0.0,
-   "moved": false,
-   "challenger": 7.766,
-   "challengerDirOk": true,
-   "commitSha256": "332fb57e745c7364f6ecf11355265c26f358332b05118d023548c4911951bdf7"
-  },
   {
    "issued": "2026-11-26",
    "target": "2026-11-27",
@@ -7698,26 +7399,332 @@
    "challenger": 0.34,
    "challengerDirOk": true,
    "commitSha256": "c83058acfaa7cc0d8348e56beb3950aa65601b2a372be61cc9e5eb4cf39ae293"
+  },
+  {
+   "issued": "2026-11-23",
+   "target": "2026-12-23",
+   "cls": "A100",
+   "h": 30,
+   "point": 1.19,
+   "lo80": 1.099,
+   "hi80": 1.289,
+   "actual": 1.19,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 1.19,
+   "challengerDirOk": true,
+   "commitSha256": "9c95b38393006d0cfa9971949894f7602e0f853b62259292ae257f92db2ffa83"
+  },
+  {
+   "issued": "2026-11-23",
+   "target": "2026-12-23",
+   "cls": "B200",
+   "h": 30,
+   "point": 7.69,
+   "lo80": 7.099,
+   "hi80": 8.33,
+   "actual": 7.504,
+   "ape": 0.02479,
+   "inside": true,
+   "naiveApe": 0.02479,
+   "moved": true,
+   "challenger": 7.69,
+   "challengerDirOk": false,
+   "commitSha256": "9c95b38393006d0cfa9971949894f7602e0f853b62259292ae257f92db2ffa83"
+  },
+  {
+   "issued": "2026-11-23",
+   "target": "2026-12-23",
+   "cls": "H100",
+   "h": 30,
+   "point": 2.69,
+   "lo80": 2.483,
+   "hi80": 2.914,
+   "actual": 2.69,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 2.655,
+   "challengerDirOk": false,
+   "commitSha256": "9c95b38393006d0cfa9971949894f7602e0f853b62259292ae257f92db2ffa83"
+  },
+  {
+   "issued": "2026-11-23",
+   "target": "2026-12-23",
+   "cls": "H200",
+   "h": 30,
+   "point": 5.236,
+   "lo80": 4.833,
+   "hi80": 5.672,
+   "actual": 4.212,
+   "ape": 0.24311,
+   "inside": false,
+   "naiveApe": 0.24311,
+   "moved": true,
+   "challenger": 5.171,
+   "challengerDirOk": true,
+   "commitSha256": "9c95b38393006d0cfa9971949894f7602e0f853b62259292ae257f92db2ffa83"
+  },
+  {
+   "issued": "2026-11-23",
+   "target": "2026-12-23",
+   "cls": "L40S",
+   "h": 30,
+   "point": 0.79,
+   "lo80": 0.729,
+   "hi80": 0.856,
+   "actual": 0.79,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 0.792,
+   "challengerDirOk": true,
+   "commitSha256": "9c95b38393006d0cfa9971949894f7602e0f853b62259292ae257f92db2ffa83"
+  },
+  {
+   "issued": "2026-11-23",
+   "target": "2026-12-23",
+   "cls": "RTX 4090",
+   "h": 30,
+   "point": 0.34,
+   "lo80": 0.314,
+   "hi80": 0.368,
+   "actual": 0.34,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 0.34,
+   "challengerDirOk": true,
+   "commitSha256": "9c95b38393006d0cfa9971949894f7602e0f853b62259292ae257f92db2ffa83"
+  },
+  {
+   "issued": "2026-12-16",
+   "target": "2026-12-23",
+   "cls": "A100",
+   "h": 7,
+   "point": 1.19,
+   "lo80": 1.143,
+   "hi80": 1.239,
+   "actual": 1.19,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 1.19,
+   "challengerDirOk": true,
+   "commitSha256": "2fb917fdae8e8744e7f27a7f6aa7336fc2dce61f01ca678c7e856b2fcb639045"
+  },
+  {
+   "issued": "2026-12-16",
+   "target": "2026-12-23",
+   "cls": "B200",
+   "h": 7,
+   "point": 7.69,
+   "lo80": 7.388,
+   "hi80": 8.004,
+   "actual": 7.504,
+   "ape": 0.02479,
+   "inside": true,
+   "naiveApe": 0.02479,
+   "moved": true,
+   "challenger": 7.67,
+   "challengerDirOk": false,
+   "commitSha256": "2fb917fdae8e8744e7f27a7f6aa7336fc2dce61f01ca678c7e856b2fcb639045"
+  },
+  {
+   "issued": "2026-12-16",
+   "target": "2026-12-23",
+   "cls": "H100",
+   "h": 7,
+   "point": 3.334,
+   "lo80": 3.203,
+   "hi80": 3.47,
+   "actual": 2.69,
+   "ape": 0.23941,
+   "inside": false,
+   "naiveApe": 0.23941,
+   "moved": true,
+   "challenger": 3.358,
+   "challengerDirOk": false,
+   "commitSha256": "2fb917fdae8e8744e7f27a7f6aa7336fc2dce61f01ca678c7e856b2fcb639045"
+  },
+  {
+   "issued": "2026-12-16",
+   "target": "2026-12-23",
+   "cls": "H200",
+   "h": 7,
+   "point": 4.606,
+   "lo80": 4.425,
+   "hi80": 4.794,
+   "actual": 4.212,
+   "ape": 0.09354,
+   "inside": false,
+   "naiveApe": 0.09354,
+   "moved": true,
+   "challenger": 4.836,
+   "challengerDirOk": false,
+   "commitSha256": "2fb917fdae8e8744e7f27a7f6aa7336fc2dce61f01ca678c7e856b2fcb639045"
+  },
+  {
+   "issued": "2026-12-16",
+   "target": "2026-12-23",
+   "cls": "L40S",
+   "h": 7,
+   "point": 0.79,
+   "lo80": 0.759,
+   "hi80": 0.822,
+   "actual": 0.79,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 0.789,
+   "challengerDirOk": true,
+   "commitSha256": "2fb917fdae8e8744e7f27a7f6aa7336fc2dce61f01ca678c7e856b2fcb639045"
+  },
+  {
+   "issued": "2026-12-16",
+   "target": "2026-12-23",
+   "cls": "RTX 4090",
+   "h": 7,
+   "point": 0.34,
+   "lo80": 0.327,
+   "hi80": 0.354,
+   "actual": 0.34,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 0.34,
+   "challengerDirOk": true,
+   "commitSha256": "2fb917fdae8e8744e7f27a7f6aa7336fc2dce61f01ca678c7e856b2fcb639045"
+  },
+  {
+   "issued": "2026-12-22",
+   "target": "2026-12-23",
+   "cls": "A100",
+   "h": 1,
+   "point": 1.19,
+   "lo80": 1.166,
+   "hi80": 1.214,
+   "actual": 1.19,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 1.19,
+   "challengerDirOk": true,
+   "commitSha256": "98ea388891d607a867933654f5c85155a206758056545418d6d83ef0055adfbd"
+  },
+  {
+   "issued": "2026-12-22",
+   "target": "2026-12-23",
+   "cls": "B200",
+   "h": 1,
+   "point": 7.502,
+   "lo80": 7.353,
+   "hi80": 7.654,
+   "actual": 7.504,
+   "ape": 0.00027,
+   "inside": true,
+   "naiveApe": 0.00027,
+   "moved": false,
+   "challenger": 7.579,
+   "challengerDirOk": false,
+   "commitSha256": "98ea388891d607a867933654f5c85155a206758056545418d6d83ef0055adfbd"
+  },
+  {
+   "issued": "2026-12-22",
+   "target": "2026-12-23",
+   "cls": "H100",
+   "h": 1,
+   "point": 2.69,
+   "lo80": 2.637,
+   "hi80": 2.744,
+   "actual": 2.69,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 2.862,
+   "challengerDirOk": false,
+   "commitSha256": "98ea388891d607a867933654f5c85155a206758056545418d6d83ef0055adfbd"
+  },
+  {
+   "issued": "2026-12-22",
+   "target": "2026-12-23",
+   "cls": "H200",
+   "h": 1,
+   "point": 4.081,
+   "lo80": 4.0,
+   "hi80": 4.163,
+   "actual": 4.212,
+   "ape": 0.0311,
+   "inside": false,
+   "naiveApe": 0.0311,
+   "moved": true,
+   "challenger": 4.409,
+   "challengerDirOk": true,
+   "commitSha256": "98ea388891d607a867933654f5c85155a206758056545418d6d83ef0055adfbd"
+  },
+  {
+   "issued": "2026-12-22",
+   "target": "2026-12-23",
+   "cls": "L40S",
+   "h": 1,
+   "point": 0.79,
+   "lo80": 0.774,
+   "hi80": 0.806,
+   "actual": 0.79,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 0.788,
+   "challengerDirOk": true,
+   "commitSha256": "98ea388891d607a867933654f5c85155a206758056545418d6d83ef0055adfbd"
+  },
+  {
+   "issued": "2026-12-22",
+   "target": "2026-12-23",
+   "cls": "RTX 4090",
+   "h": 1,
+   "point": 0.34,
+   "lo80": 0.333,
+   "hi80": 0.347,
+   "actual": 0.34,
+   "ape": 0.0,
+   "inside": true,
+   "naiveApe": 0.0,
+   "moved": false,
+   "challenger": 0.34,
+   "challengerDirOk": true,
+   "commitSha256": "98ea388891d607a867933654f5c85155a206758056545418d6d83ef0055adfbd"
   }
  ],
  "aggregate": {
   "1": {
-   "n": 258,
-   "mape": 2.21,
-   "naiveMape": 2.21,
+   "n": 264,
+   "mape": 2.17,
+   "naiveMape": 2.17,
    "coverage80": 82.2
   },
   "7": {
-   "n": 228,
-   "mape": 2.7,
-   "naiveMape": 2.7,
-   "coverage80": 81.1
+   "n": 234,
+   "mape": 2.78,
+   "naiveMape": 2.78,
+   "coverage80": 80.8
   },
   "30": {
-   "n": 108,
-   "mape": 4.19,
-   "naiveMape": 4.19,
-   "coverage80": 75.0
+   "n": 114,
+   "mape": 4.21,
+   "naiveMape": 4.21,
+   "coverage80": 75.4
   }
  },
  "backtest": {
